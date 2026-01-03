@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <header>
+        <div>
+        
+            <nav>
+                <ul class="nav-links">
+                    <img src="images/logo.png" alt="Garage Couropsnov Logo">
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Aanbod.html">Aanbod</a></li>
+                    <li><a class="active" href="Contact.html">Contact</a></li>
+                    <li><a href="Over ons.html">Over ons</a></li>
+                </ul>
+            </nav>
+        </div>
+
+
+    </header>
+    <main>
+        <h1 class="header">Contacteer ons</h1>
+        <form method="get" action="https://jkorpela.fi/cgi-bin/echo.cgi">
+            <label for="Voornaam">Voornaam: </label><br>
+            <input type="text" id="Gegevens" name="Voornaam"><br><br>
+            <label for="Achternaam">Achternaam: </label><br>
+            <input type="text" id="Gegevens" name="Achternaam"><br><br>
+            <label for="Adres">Adres: </label><br>
+            <input type="text" id="Gegevens" name="Adres"><br><br>
+            <label for="Email">Email:* </label><br>
+            <input type="email" id="Gegevens" name="Voornaam" required><br><br>
+            <label for="Telefoon">Telefoonnummer: </label><br>
+            <input type="text" id="Gegevens" name="Telefoon"><br><br>
+
+
+            <label for="radio">Reden voor contact:</label><br>
+            <input type="radio" id="keuze" name="contact" checked> Aankoop:
+            <input type="radio" id="keuze" name="contact"> Onderhoud:
+            <input type="radio" id="keuze" name="contact"> Andere: <br><br>
+
+
+            <label for="Bericht">Laat hier een bericht achter:* </label><br>
+            <input type="text" id="Bericht" name="Bericht" required><br><br><br>
+
+            
+            <input type="submit" value="Verzenden">
+            <input type="reset" value="Gegevens wissen">
+        </form>
+
+        <div class="chatbox">
+            <p>Chat hier live met ons</p>
+        </div>
+        
+    </main>
+    <footer>
+        <div>
+            <div class="footer1">
+                <ul> Openingsuren:
+
+                    <li>Maandag - Vrijdag: 08:00 - 18:00</li>
+                    <li>Zaterdag: 09:00 - 14:00</li>
+                    <li>Zondag: Gesloten</li>
+                </ul>
+            </div>
+            <div class="footer2">
+                <ul> Contactgegevens:
+                    <li>Adres: Couropsnovlaan 32, 6769 Couropsnovinie</li>
+                    <li>Telefoon: 012 34 56 78 90</li>
+                    <li>Email: couropsnov@gmail.com</li>
+                </ul>
+
+            </div>
+        </div>
+        <p class="footer">&copy; 2024 Garage Couropsnov. All rights reserved.</p>
+         <p class="footer">Dit is een virtuele oefenfirma. Informatie, transacties en goederen op deze website zijn fictief en hebben louter educatieve doeleinden.</p>
+
+
+    </footer>
+</body>
+
+</html>

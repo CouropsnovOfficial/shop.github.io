@@ -1,0 +1,197 @@
+body {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 150px;
+    background-color: black;
+    align-items: center;
+
+}
+
+header {
+    width: auto;
+    padding: 30px;
+    background-color: yellow;
+    vertical-align: middle;
+}
+
+.active {
+    color: grey;
+    text-decoration: underline;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    float: left;
+}
+
+.hyperlinks {
+    color: white;
+    text-decoration: none;
+}
+
+.hyperlinks:hover {
+    color: grey;
+    text-decoration: underline;
+}
+/* ---------------------------------------------------------------------------------------------------------------------------------------- */
+/* navigatiebalk */
+
+nav {
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0px;
+    margin: 0px 0px 0px 0px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color: grey;
+}
+
+nav ul li {
+    display: inline-block;
+    text-align: center;
+    width: 120px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 20px;
+    color: yellow;
+}
+
+/* --------------------------------------------------------------------------------------------------------------------------------------- */
+/* headers */
+
+h1 {
+    display: block;
+   text-align: center;
+    color: yellow;
+    font-size: 50px;
+    margin-top: 30px;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------------------- */
+/* bovenste rij */
+
+div.plusimage3 {
+    width: auto;
+    height: 30%;
+    display: flex;
+    align-items: center;
+
+}
+
+div.tekst3 {
+    color: white;
+    text-align: left;
+    display: block;
+    width: 25%;
+    border: 5px solid grey;
+    margin: 50px 50px 50px 50px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+img.materials {
+    width: 25%;
+    height: auto;
+    float: right;
+    margin: 50px 50px 50px 50px;
+   
+}
+
+div.empty {
+    width: 25%;
+}
+
+.chatbox {
+    width: 250px;
+    height: 70px;
+    border: solid grey 5px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    text-align: left;
+}
+/* -------------------------------------------------------------------------------------------------------------------------------------- */
+/* tabel */
+table {
+    margin-top: 40px;
+    width: 50%;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.tabel {
+    width: 100%;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-bottom: 50px;
+}
+
+th, td {
+    border: solid grey 2px;
+    padding: 10px 20px 10px 20px;
+}
+/* -------------------------------------------------------------------------------------------------------------------------------------- */
+/* footer */
+
+footer div {
+    color: white;
+    font-size: 20px;
+    text-align: left;
+    padding-bottom: 10px;
+    width: auto;
+    height: 150px;
+}
+
+footer div.footer1 {
+    float: left;
+    padding-left: 50px;
+}
+
+footer div.footer2 {
+    float: right;
+    text-align: right;
+    padding-right: 50px;
+}
+
+
+footer p {
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    width: 100%;
+}
+
+p.contactgegevens {
+    font-size: 20px;
+    color: white;
+    text-align: right;
+    text-align: top;
+    padding-right: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer {
+    border: solid grey 5px;
+}
